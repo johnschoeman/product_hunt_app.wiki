@@ -45,10 +45,8 @@
 | parent_comment_id | integer | |
 | user_id | integer | not null |
 | post_id | integer | not null |
-| [subject_id] | integer | not null |
-| [subject_type] | string | not null, inclusion in: ["POST", "COMMENT"] |
 
-* belongs to: user, post, [subject]
+* belongs to: user, post
 
 ## Bonus Schema
 
