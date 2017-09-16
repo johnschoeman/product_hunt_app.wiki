@@ -1,9 +1,9 @@
-### NavBar
+## NavBar
 
-### Homepage - Products
+## Homepage - Products
 
-### Userpage
+## Userpage
 
-### Product Detail Modal - Discussion
+## Product Detail Modal - Discussion
 
-### Search
+## Search
