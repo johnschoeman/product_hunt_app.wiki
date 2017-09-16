@@ -1,4 +1,4 @@
-Product Hunt App, a Product Hunt clone, is a product curation application website which lists popular technologies and products by category which users can follow, review, comment on.  
+Product Hunt App, a Product Hunt clone, is a product curation web application which lists popular technologies and products by category.  Users can subscribe to product feeds by category.  Products have individual detail views where users can review and comment.
 
 ### 1. New Account Creation, Login, and Guest/Demo Login
 
