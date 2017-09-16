@@ -68,4 +68,14 @@
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key  |
 
+### Follows
+
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+
 ### Notifications
+
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
