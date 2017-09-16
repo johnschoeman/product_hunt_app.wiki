@@ -44,4 +44,5 @@ Product Hunt maintains and API and provides endpoints to access their data.
 
 * Collections      - Grouping products by predefined category
 * Upvotes and Tags - Polymorphic attributes applicable to products and comments
+* Following        - Allow users to follow specific topics/customize their product feed
 * Live Chat        - Live multi-user communication via sockets
