@@ -40,7 +40,12 @@
 
 ### User routes
 
-* ```/:username```             - user profile page
+* ```/:username```             - user profile page - display user liked products
+* ```/:username/submitted```   - user profile page - display user submitted products
+* ```/:username/made```        - user profile page - display user made products
+* ```/:username/topics```      - user profile page - display user made topics
+* ```/:username/collections``` - uper profile page - display user made collections
+* ```/:username/followed_collections```   - uper profile page - display user followed collections
 
 ### Post routes
 
@@ -56,14 +61,13 @@
 * ```/search/topics?q=:query_string``` - search feature: filter by topic
 * ```/search/userss?q=:query_string``` - search feature: filter by user
 
-### Topics routes
+### Topics routes (bonus - tags)
 
 * ```/topics```                - all topics index
 * ```/topics/:topic_name```    - post index filtered by topic
 * ```/yours/customize```       - customize topic subscription/userfeed
 * ```/topics/:topic_name?subtopic=:id``` - further filter topic index by subtopic
 
-### Collection routes
+### Collection routes (bonus - playlists)
 
-* ```/:username/collections``` - index all the collections belonging to a user
-* ```/:username/collections/:collection_name``` - a single collection: index of products in the collection
+* ```/e/:collection_name``` - a single collection: index of products in the collection
