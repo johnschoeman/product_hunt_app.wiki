@@ -5,8 +5,8 @@ Welcome to the product_hunt_app wiki!
 [Product Hunt App]() (This link doesn't work yet)
 
 + [MVP list](MVP-list)
-+ [Schema](Schema)
++ [Schema](Database-Schema)
 + [Routes](routes)
-+ [Sample State](sample state)
++ [Sample State](Sample-State)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
