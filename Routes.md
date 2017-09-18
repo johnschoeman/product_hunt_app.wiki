@@ -37,6 +37,9 @@
 * ```/```                      - home page: lists all posts
 * ```/login```
 * ```/signup```
+* ```/auth/facebook?origin=%2f``` - log in with facebook
+* ```/auth/twitter?origin=%2f```  - log in with twitter
+* ```/auth/angellist?origin=%2f``` - log in with angellist
 
 ### User routes
 
