@@ -14,6 +14,10 @@
 
 [[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/Search_Interface.png]]
 
+## OAuth Login and Logout
+
+[[]]
+
 ## Homepage - Products Index Page
 
 [[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/Products_Index_Page.png]]
