@@ -6,8 +6,10 @@
 ### NavBar
 * NavBar
   - Search Component
+    - ```search:```
   - Site Navigation Component
   - Session Navigation Component
+    - state: ```session:```
 
 ### Products Index Page
 * HeroBanner
