@@ -1,5 +1,12 @@
 ## Hero Banner
-[[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/Web%201920%20%E2%80%93%20Hero%20Banner.png]]
+
+## Header
+
+[[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/Header.png]]
+
+## Header with Dropdowns
+
+[[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/Header_with_dropdowns.png]]
 ## Homepage - Products
 
 ## Userpage
