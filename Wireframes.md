@@ -16,7 +16,7 @@
 
 ## OAuth Login and Logout
 
-[[]]
+[[https://github.com/johnschoeman/product_hunt_app/blob/master/docs/wireframes/OAuth_Login%402x.png]]
 
 ## Homepage - Products Index Page
 
