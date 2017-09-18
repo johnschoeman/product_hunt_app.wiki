@@ -5,15 +5,16 @@
 | Column Name  | Data Type    | Details      |
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key  |
-| name | string | not null |
-| tagline | string | not null |
-| redirect_url | string | not null |
-| screenshot_url | string | not null |
-| category_id | integer | not null |
-| user_id | integer | not null |
+| name         | string       | not null |
+| tagline      | string       | not null |
+| redirect_url | string       | not null |
+| screenshot_url | string     | not null |
+| category_id  | integer      | not null |
+| user_id      | integer      | not null |
 
-* belongs to: user [, category]
-* has many:   comments
+* belongs to: user [, topic] [,collection]
+* has many: comments
+* has_many: upvotes
 
 * maintains urls to fetch product data from product maker?
 * where does post product data come from?
@@ -32,7 +33,7 @@
 | website_url | string | |
 | image_url | string | |
 
-* has many: posts, comments
+* has many: posts, comments, collections
 
 
 ### Comments
@@ -50,32 +51,60 @@
 
 ## Bonus Schema
 
-### Collections
+### Collection
 
 | Column Name  | Data Type    | Details      |
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key  |
+| user_id | integer | not null |
+| collection_name | integer | not null |
 
-### Likes
+* has_many products
+* belongs to user
 
-| Column Name  | Data Type    | Details      |
-| ------------ | ------------ | ------------ |
-| id           | integer      | not null, primary key  |
-
-### Tags
-
-| Column Name  | Data Type    | Details      |
-| ------------ | ------------ | ------------ |
-| id           | integer      | not null, primary key  |
-
-### Follows
+### Collections ( Join Table )
 
 | Column Name  | Data Type    | Details      |
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key  |
+| product_id   | integer    | not null |
+| collection_id | integer | not null |
 
-### Notifications
+### Upvote - polymorphic (products, comments)
 
 | Column Name  | Data Type    | Details      |
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key  |
+| user_id | integer | not null |
+| upvotable_id | integer | not null |
+| upvotable_type | string | not null, inclusion |
+
+* [user_id, upvotable_id, upvotable_type] uniqueness
+* belongs to user
+* belongs to upvotable
+
+### Tag (topic)
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+| title | string | not null |
+| post_id | integer | not null |
+
+[title, post_id] uniqueness
+has many products
+
+### Tags (join table)
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+| post_id | string | not null |
+| tag_id | integer | not null |
+
+### Follow (polymorphic joins table?  users can follow other users/topics/collections)
+
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+| followable_id | integer | not null |
+| followable_type | string | not null |
+| follower_id | integer | not null |
