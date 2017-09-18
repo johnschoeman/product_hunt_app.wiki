@@ -18,7 +18,7 @@ Product Hunt maintains and API and provides endpoints to access their data.
 
 ### 5. Profile Pages
 
-* Users have a private page to display their information
+* Users have a public page to display their information when logged in
 * Dashboard to other features and information
 * Adequate styling
 * Smooth, but-free navigation
@@ -30,14 +30,14 @@ Product Hunt maintains and API and provides endpoints to access their data.
 * Comment list display
 * New comment form
 * Adequate styling
-* Smooth, but-free navigation
+* Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate feature
 
 ### 7. Search (Users and/or Products)
 
 * Navbar search resulting in Top, Product, Collection, Topic, and User results
 * Adequate styling
-* Smooth, but-free navigation
+* Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate feature
 
 ### 8. Bonuses
