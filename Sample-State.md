@@ -1,15 +1,16 @@
 ```javascript
 // entities
-//   -all posts
-//   -post details
+//   -products
 //   -comments
 //   -reviews
 //   -user details
 //   -topics
+//   -collections
 //
 // ui
-//   -current post: 17
+//   -current product: 17
 //   -current user: 5
+//   -current topic: 19
 //
 // session
 //   -user
@@ -17,18 +18,19 @@
 // errors
 //   -session
 //   -comment form
-//   -post form
+//   -new product form
+//   -edit product form
 
 let state = {
   entities: {
-    posts: {
+    products: {
       1: {
         id: 1,
-        name: "Post 1 name",
-        headline: "Post 1 headline",
+        name: "Product 1 name",
+        headline: "Product 1 headline",
         image_url: "image_url",
         author_id: 11,
-        topics: [...topics],
+        topics: [topic1Id, topic2Id, ...],
         upvote_count: 42,
         comment_count: 12,
         current_user_upvoted: false,
@@ -36,19 +38,27 @@ let state = {
         created_at: 'date-time'
 
       },
-      2: {
-        id: 1,
-        name: "Post 2 name",
-        headline: "Post 2  headline",
-        author_id: 32,
-        ...
-      }
-    },
 
-    post: {
-      id: 173,
-      name: "Post 173 name",
-      headline: "Post 173 headline",
+    2: {
+        id: 2,
+        name: "Product 2 name",
+        headline: "Product 2 headline",
+        image_url: "image_url",
+        author_id: 17,
+        topics: [topic1Id, topic2Id, ...],
+        upvote_count: 1729,
+        comment_count: 1618,
+        current_user_upvoted: false,
+        website_url: "www.example.com",
+        created_at: 'date-time'
+
+      },
+
+
+      173: {  //Currently viewed product
+        id: 173,
+      name: "Product 173 name",
+      headline: "Product 173 headline",
       image_url: "image_url",
       author_id: 11,
       maker: { userobj },
@@ -61,12 +71,13 @@ let state = {
       website_url: "www.example.com",
       related_products: [...products], //ordered at model level
       featured: 'date-time',
-      media_urls: [...urls], //ordered at model level
+      media_urls: [url1Id, url2Id, ...], //ordered at model level
 
-      reviews: [...reviews], //ordered at model level
+      reviews: [review1Id, review2Id, ...], //ordered at model level
 
-      discussion: [...comments] //ordered at model level
-    }
+      discussion: [comment1Id, comment2Id,...] //ordered at model level
+      }
+    },
 
     topics: {
       1: {
@@ -85,7 +96,7 @@ let state = {
         id: 1,
         body: "Comment 1 body",
         comment_parent: { commentobj },
-        post: { postobj },
+        productId: productId
         user: { userobj },
         likes: 165,
         link_url: "link_url",
@@ -103,12 +114,12 @@ let state = {
       id: 17,
       username: 'username',
       headline: 'three word phrase',
-      upvotes: [...posts],
-      submitted: [...posts],
-      made: [...posts],
-      topics: [...topics],
-      collections_made: [...collections],
-      followed_collections: [...collections]
+      upvotes: [post1Id, post2Id, ...],
+      submitted: [post17Id, post19Id, ...],
+      made_products: [products173Id, ...],
+      topics: [...topicIds],
+      collections_made: [...collectionIds],
+      followed_collections: [...collectionIds]
     }
 
     reviews: {
@@ -121,16 +132,16 @@ let state = {
 
     search: {
       search_term: "mac apps",
-      user_results: [...users],
-      post_results: [...posts],
-      collection_results: [...collections]
+      user_results: [...userIds],
+      product_results: [...productIds],
+      collection_results: [...collectionIds]
     }
 
   },
 
   ui: {
     loading: true/false,
-    current_post: 173,
+    current_product: 173,
     current_topic: 3,
     current_user: 17
   },
@@ -144,7 +155,7 @@ let state = {
 
   errors: {
     session: ['must be logged in to see form'],
-    new_post_form: ['post name can\'t be blank'],
+    new_product_form: ['post name can\'t be blank'],
     new_comment_form: ['comment can\'t be blank']
   }
 };
