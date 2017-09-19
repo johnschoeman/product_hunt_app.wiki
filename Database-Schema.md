@@ -1,6 +1,6 @@
 ## MVP Schema
 
-### Posts
+### Products
 
 | Column Name  | Data Type    | Details      |
 | ------------ | ------------ | ------------ |
