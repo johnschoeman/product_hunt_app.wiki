@@ -9,7 +9,7 @@
 ### posts
 
 * ```GET    api/posts``` - get all posts
-ADD GET SINGLE POST
+* ```GET api/posts/:id``` - get single post
 * ```POST   api/posts``` - create a new post
 * ```DELETE api/posts/:id``` - delete a post
 * ```PATCH  api/posts/:id``` - update a post
@@ -35,9 +35,12 @@ ADD GET SINGLE POST
 ### Main routes and auth
 
 * ```/```                      - home page: lists all posts
+
+### Session Based Auth
 * ```/login```
 * ```/signup```
-DO SESSION BASED AUTHENTICATION
+
+### OAuth routes (very optional)
 * ```/auth/facebook?origin=%2f``` - log in with facebook
 * ```/auth/twitter?origin=%2f```  - log in with twitter
 * ```/auth/angellist?origin=%2f``` - log in with angellist
