@@ -25,6 +25,8 @@
 | ------------ | ------------ | ------------ |
 | id           | integer      | not null, primary key |
 | username     | string       | not null, unique |
+| password_digest| string | not null |
+| session_token | string |not null |
 | headline | string | |
 | email        | string       | not null, unique |
 | twitter_username  | string | unique |
@@ -33,7 +35,7 @@
 | website_url | string | |
 | image_url | string | |
 
-* has many: posts, comments, collections
+* has many: products, comments, collections
 
 
 ### Comments
